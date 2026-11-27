@@ -50,6 +50,61 @@ Google's guide says there is a **Generative AI performance report** in Search Co
 - [Analyzing performance on Google Search](https://youtu.be/5LF6SwB5jZ0) by Google Search Central. Short and official.
 - [Google Search Console Tutorial (2026): The Complete Guide](https://www.youtube.com/watch?v=93uhFZ_9IzY) by Surfer Academy. Setup and reports.
 
+## Real-life example
+
+This is an illustrative example, not a report from a real site.
+
+Sam writes a small cooking newsletter and had verified the site in Search Console months ago. Sam had never opened Performance.
+
+On a Sunday, Sam set the range to the last 28 days and compared it with the 28 days before. The pages tab showed the homepage and one soup recipe. The queries tab showed people searching "cheap lentil soup" and "how to use leftover rice." Sam had a rice page. Sam did not have a lentil page. A few queries sat near the top but not in first place. Sam did not treat the position as a prize. It was a hint that Google already knew some pages, and that people were asking a question the site did not answer.
+
+Sam exported the table and asked a chatbot which queries had no matching page. The tool said lentils. Sam checked the file by hand before trusting it. The lentil query was really there.
+
+Sam then wrote one page, "Cheap lentil soup for four," with the answer in the first lines. What changed that day was the plan. Sam stopped guessing topics and started from searches real people had already typed.
+
+## Quiz
+
+### Q1. What is Google Search Console?
+
+<details>
+<summary>Show answer</summary>
+
+A free tool from Google that shows how your site does in Google Search, including what people typed before they saw you.
+</details>
+
+### Q2. What is the difference between clicks and impressions?
+
+<details>
+<summary>Show answer</summary>
+
+An impression is a time your page appeared in results, and a click is a visit from those results. CTR is clicks divided by impressions.
+</details>
+
+### Q3. What is a useful way to read average position?
+
+<details>
+<summary>Show answer</summary>
+
+Position 1 is the top. The beginner routine looks at queries around positions 4 to 11, because those pages are close and may be worth improving.
+</details>
+
+### Q4. How often does the lesson suggest a beginner open Search Console?
+
+<details>
+<summary>Show answer</summary>
+
+About once a month, for about 20 minutes, or after a big change. Google does not ask you to log in every day.
+</details>
+
+### Q5. An AI tool summarizes your export. What should you do next?
+
+<details>
+<summary>Show answer</summary>
+
+Check its answer against the real rows. The lesson says an AI tool can be wrong, so the export stays the source.
+</details>
+
+
 ## Do today
 
 1. Add and verify a site in Search Console, if you have not. (Domain property is easiest if you can edit DNS.)

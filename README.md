@@ -30,6 +30,26 @@ Each lesson file needs:
 
 To replace a lesson, edit that file and push. Keep the filename pattern. Check with `npm run build` before you push if you want to catch a missing heading or summary.
 
+### Real-life example and quiz
+
+These two sections are optional. Every lesson in the course includes them, and a future `day-NN.md` can use the same headings. The site styles them whenever it finds them. Put them after the teaching sections and before `## Do today`, so the action and the posts stay at the end.
+
+`## Real-life example` is plain paragraphs, about 150 to 250 words. Frame it as an illustrative example. Do not invent statistics or put fake quotes in a real person's mouth.
+
+`## Quiz` is 4 or 5 questions. Each one is a `### Q1.` heading (then Q2, Q3, and so on) and a native details block:
+
+```markdown
+### Q1. Question text?
+
+<details>
+<summary>Show answer</summary>
+
+One or two sentences that explain the answer.
+</details>
+```
+
+The site turns each question into a card. The summary text should stay `Show answer`. No points, streaks, or saved progress. If you leave the details tags off and put the answer in the paragraphs under the heading, the card still works.
+
 `content/landing-copy.md` is the landing page wording. Phrases such as “10 short lessons” stay as written there. The lesson cards themselves come from the day files.
 
 ## Deploy

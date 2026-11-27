@@ -34,6 +34,61 @@ Chatbots with web search also send bots to your site. Some guides tell you to al
 - [Google Search Console: how to use it](https://developers.google.com/search/docs/monitor-debug/search-console-start)
 - [Google's learning paths for Search fundamentals and Technical SEO](https://developers.google.com/search/blog/2026/10/seo-learning-paths)
 
+## Real-life example
+
+This is an illustrative example, not a report from a real site.
+
+Noor photographs weddings and keeps the galleries on her own site. A friend said a new gallery was "not on Google." Noor did not buy a tool. She walked the checks from this lesson.
+
+She searched `site:` plus her domain. The home page showed. The new gallery did not. In Search Console she pasted the gallery URL into URL Inspection. It was not indexed. Then she opened `robots.txt` and found a leftover line from a redesign: `Disallow: /galleries/`. Bots could visit the home page and were told to stay out of the galleries.
+
+That one line is the chain from Day 1. If a page is not crawled, it is not indexed, and it cannot be shown. She deleted the Disallow line. She checked that the site used https, and she opened the gallery on her phone. The photos loaded, but a footer link went to an old address that redirected twice. She pointed the footer at the final URL.
+
+She asked Search Console to recrawl the gallery. This example stops there. Indexing is not instant, and the story does not invent a day when the page appeared. What changed is that Google was no longer blocked, and Noor had a short list of what she had fixed.
+
+## Quiz
+
+### Q1. Why does technical SEO come before more writing?
+
+<details>
+<summary>Show answer</summary>
+
+Search engines have to crawl and index a page before they can show it. If those two steps fail, a better article still cannot appear.
+</details>
+
+### Q2. What does robots.txt do?
+
+<details>
+<summary>Show answer</summary>
+
+It is a small file that tells bots where they may go. One wrong Disallow line can hide a whole section of the site, or the whole site.
+</details>
+
+### Q3. What does "Crawled - currently not indexed" mean?
+
+<details>
+<summary>Show answer</summary>
+
+Google saw the page and chose not to store it, which is common. Improve the page, link to it, and check again later.
+</details>
+
+### Q4. Can Google find pages without a sitemap?
+
+<details>
+<summary>Show answer</summary>
+
+Yes. A sitemap might speed up discovery, but pages can still be found without one.
+</details>
+
+### Q5. Name two of the seven checks.
+
+<details>
+<summary>Show answer</summary>
+
+Any two count: indexed or not, robots.txt, a sitemap, works on a phone, fast enough, uses https, and no broken links or long redirect chains.
+</details>
+
+
 ## Do today
 
 1. Open `yourdomain.com/robots.txt` for a site you care about. Read it. Is anything blocked that should not be?

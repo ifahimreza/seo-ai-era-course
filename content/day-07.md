@@ -45,6 +45,61 @@ Other guides give more practical steps. They are not official, so test them:
 5. Be mentioned in other places.
 6. Ignore anyone who sells a secret trick.
 
+## Real-life example
+
+This is an illustrative example, not a report from a real site.
+
+Eli runs a two-page site for a bicycle repair class. Students had started asking chatbots where a beginner could learn to fix a bike nearby. Eli almost paid for a GEO package. This lesson says to test first.
+
+Eli opened robots.txt. Nothing blocked Googlebot, OAI-SearchBot, PerplexityBot, or Claude-SearchBot. The bots could already come in. The writing was the gap. The homepage talked about a love of cycling and never answered a question.
+
+Eli added a heading: "Where can a beginner learn basic bike repair?" Under it were about fifty words: who the class is for, what the first evening covers, and how to book. Eli did not add an llms.txt file. Google's guide says that kind of extra file is not needed for Google Search.
+
+Then Eli asked ChatGPT and Perplexity five questions a student would type. In that single test, both named a community centre and a shop, not Eli. Eli wrote the names down and did not call it a ranking. It was a starting point. The page was now something an answer could quote, and the next job was to be mentioned in places those answers already trusted.
+
+## Quiz
+
+### Q1. What do GEO and AEO mean in this lesson?
+
+<details>
+<summary>Show answer</summary>
+
+Getting your page cited, or your name mentioned, inside AI answers such as ChatGPT, Claude, Perplexity, and Google's AI results.
+</details>
+
+### Q2. What does Google say AI search optimization still is?
+
+<details>
+<summary>Show answer</summary>
+
+Still SEO. Google says optimizing for its generative AI features is optimizing for the search experience.
+</details>
+
+### Q3. Which tactics does Google say you can ignore?
+
+<details>
+<summary>Show answer</summary>
+
+Chunking content for its own sake, extra AI text files such as llms.txt, and chasing inauthentic mentions. Helpful, unique pages still matter more.
+</details>
+
+### Q4. What is the difference between a citation and a mention?
+
+<details>
+<summary>Show answer</summary>
+
+A citation is the AI showing your page as a source. A mention is the AI naming your brand or you in the text, with or without a link.
+</details>
+
+### Q5. What should you check in robots.txt for AI tools?
+
+<details>
+<summary>Show answer</summary>
+
+Look for Disallow lines that block the search bots those tools send, such as OAI-SearchBot, PerplexityBot, Claude-SearchBot, or Googlebot.
+</details>
+
+
 ## Do today
 
 1. Check robots.txt for any site you care about. Search for "Disallow" lines that block OAI-SearchBot, PerplexityBot, Claude-SearchBot or Googlebot.

@@ -45,6 +45,61 @@ A basic sheet is enough. Columns: date, tool, prompt, named?, linked?, top 3 sou
 - Do not post a result as a fact if it is one run. Say "in my test".
 - Clicks from AI tools can be small. Mentions still help people remember you.
 
+## Real-life example
+
+This is an illustrative example, not a report from a real site.
+
+Nora sells handmade soap and wanted to know if chatbots named her shop. There is no official dashboard for that, so she used the sheet from this lesson.
+
+She wrote ten prompts in her customers' words: gentle soap for dry hands, soap for sensitive skin, handmade soap compared with a drugstore bar, and seven more. She did not need a volume number. She needed the same list next month.
+
+One evening she ran five prompts in ChatGPT and five in Perplexity. For each she wrote the date, the tool, the prompt, who was named, and whether her shop was named or linked. Her shop was not named. A large shop and two review sites showed up more than once. She marked those sites as places to study.
+
+She did not post "AI cannot see me" as a fact. Her note said "in my test, on this date, these names came up." Answers change, and five prompts are only a start. Next month she will paste the same prompts and add a column. What changed this week is that she has a baseline to compare, instead of a feeling.
+
+## Quiz
+
+### Q1. Why is AI visibility harder to measure than Google search?
+
+<details>
+<summary>Show answer</summary>
+
+ChatGPT and Perplexity have no official dashboard of your mentions. Answers also change, so two people can ask the same thing and see different names.
+</details>
+
+### Q2. What goes into the simple monthly check?
+
+<details>
+<summary>Show answer</summary>
+
+A list of prompts, run in a few tools, with the date, who was named, and whether you were named or linked. The same prompts next month make it comparable.
+</details>
+
+### Q3. Where can the prompt list come from?
+
+<details>
+<summary>Show answer</summary>
+
+Start with real queries from Search Console and turn them into questions. Add "best X for Y" and "X versus Y" prompts your customers would actually type.
+</details>
+
+### Q4. Why does the lesson say not to trust one screenshot?
+
+<details>
+<summary>Show answer</summary>
+
+A single run is a story, not proof. Say "in my test," keep the date, and repeat the same prompts before you treat a pattern as real.
+</details>
+
+### Q5. A tool gives you an AI visibility score. What does the lesson prefer?
+
+<details>
+<summary>Show answer</summary>
+
+Prefer your own repeatable sheet, because a score can move for reasons you cannot see. A small test you can rerun is more useful than a number you cannot check.
+</details>
+
+
 ## Do today
 
 1. Build the sheet. Write 10 prompts from your niche.

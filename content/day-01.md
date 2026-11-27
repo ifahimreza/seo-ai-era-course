@@ -46,6 +46,61 @@ Notice the mood. Nobody says "forget SEO". They say "SEO plus AI".
 
 - [The Complete SEO & AI SEO Course for 2026 (Full Beginner's Guide)](https://www.youtube.com/watch?v=7DRO4rEIHDk) by Surfer Academy. It is long. Watch it in small pieces over the 10 days.
 
+## Real-life example
+
+This is an illustrative example, not a report from a real site.
+
+Rafi keeps a small blog about fixing things in a rented flat. His page "How to stop a window from rattling" opened with a long story about a storm. The steps sat near the bottom.
+
+He asked that same question in Google, then in ChatGPT, and then in Perplexity. Google showed short guides with the steps at the top. The two chatbots named some of those guides and, in one answer, a forum thread. Rafi's page was not among them. He treated that as one look on one day, not as a score.
+
+He rewrote the page so the first lines said what causes the rattle and what to try first. He added headings for the smaller questions a tool might also ask: loose screws, a draft, and when to call someone. The storm story moved to the end, as a note.
+
+Nothing here claims a new ranking. What changed was the page. A person, a search engine, and a chatbot can all read the answer without hunting for it. That is the chain from this lesson. If a page is easy to read, it can be crawled, stored, and used as a source.
+
+## Quiz
+
+### Q1. What are the three steps behind every search?
+
+<details>
+<summary>Show answer</summary>
+
+Crawl, index, and serve. A bot visits the page, the engine stores what it found, and later it may show that page when someone asks.
+</details>
+
+### Q2. If a page is not crawled, can it show up in results?
+
+<details>
+<summary>Show answer</summary>
+
+No. If it is not crawled, it is not indexed, and if it is not indexed, it cannot be shown.
+</details>
+
+### Q3. What is query fan-out?
+
+<details>
+<summary>Show answer</summary>
+
+The AI does not search once. It asks several related questions at the same time, so one clear page can be pulled in by many small questions.
+</details>
+
+### Q4. What is a citation?
+
+<details>
+<summary>Show answer</summary>
+
+A citation is a link or mention that an AI answer gives to your page, so a reader can see you were used as a source.
+</details>
+
+### Q5. Does this lesson say to drop SEO because of AI answers?
+
+<details>
+<summary>Show answer</summary>
+
+No. Google says its AI features sit on normal ranking systems, and the public posts in the lesson say the same: SEO plus AI, not SEO instead of AI.
+</details>
+
+
 ## Do today
 
 1. Ask the same question in Google, ChatGPT and Perplexity. Pick one you care about, like "how do I fix a slow wordpress site?". Write down which sites each one shows.

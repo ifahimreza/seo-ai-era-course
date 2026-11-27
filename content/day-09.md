@@ -45,6 +45,61 @@ Link-only roundups. Edgar (@edgar_sanchez) posts weekly marketing roundups with 
 - Credit sources. If a tip is from someone else, say so.
 - Never invent a result. If you tested nothing, share what you learned or ask a question.
 
+## Real-life example
+
+This is an illustrative example, not a report from a real site.
+
+Chris wanted to post about SEO on X without sounding like a bot. Chris picked three patterns from the ten: a steps post, a dumb question, and one quick tip.
+
+For each pattern Chris wrote three hooks, then cut every hook to under twelve words. The steps hook that survived was "A monthly search habit that takes twenty minutes." The question was "Why write the post before you check the query?" The tip was "Put the answer in the first two lines."
+
+Chris posted only the steps one, because it came from a real Sunday in Search Console. Five short lines: open the report, set 28 days, read the queries, pick one missing page, write that page. No hashtag. No emoji. The link to the new page went in a reply, not in the post. Chris did not claim a ranking. There was no result yet.
+
+One person replied with a query of their own. That was the whole win. What changed was the habit: one true post, in Chris's words, built from a pattern in the lesson instead of a copied thread.
+
+## Quiz
+
+### Q1. What is a hook?
+
+<details>
+<summary>Show answer</summary>
+
+The first line of a post. People see that line while scrolling, and they move on if it does not promise something.
+</details>
+
+### Q2. Why do link-only roundups fail in this lesson?
+
+<details>
+<summary>Show answer</summary>
+
+They give no reason to stop scrolling. A post needs a step, a result, or a point of its own before a link is useful.
+</details>
+
+### Q3. Name two of the four formats.
+
+<details>
+<summary>Show answer</summary>
+
+Any two: a steps post, a hot take, a case update with honest numbers, or a thread when the steps need more room.
+</details>
+
+### Q4. Where should a link go?
+
+<details>
+<summary>Show answer</summary>
+
+In a reply, not in the post. The post itself should stand without making people leave.
+</details>
+
+### Q5. What must you never invent?
+
+<details>
+<summary>Show answer</summary>
+
+A result you did not get. If you have not tested anything, share what you learned or ask a question, and credit other people's tips.
+</details>
+
+
 ## Do today
 
 1. Pick 3 of the 10 patterns. Write 3 hooks for each, on SEO or AI SEO topics you actually know.

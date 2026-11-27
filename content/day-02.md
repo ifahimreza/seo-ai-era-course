@@ -52,6 +52,63 @@ Before you write a page, ask:
 
 If you answer "no" to any, pick a different keyword.
 
+## Real-life example
+
+This is an illustrative example, not a report from a real site.
+
+Lina is opening a tiny shop for indoor plants. She almost wrote one post called "Everything about houseplants." That is a topic, not a search.
+
+She typed "houseplant" into Google and read the autocomplete lines: low light, safe for cats, watering schedule. People Also Ask added "what is the easiest indoor plant?" She wrote each line down. Those are keywords, the words people type.
+
+Then she named the intent. "Easiest indoor plant" is informational. The person wants to learn. "Buy a monstera" is transactional. The person wants to shop. She searched both. Page one for the first query was guides. Page one for the second was shops. A blog post fits the first. It would be a poor match for the second, so she did not write it yet.
+
+She kept "easiest indoor plant for low light" and used the three-question filter. People search it, because autocomplete shows it. She can see what they want, because page one is guides. She can add something those guides do not have: which of the plants actually lived in her own north-facing window. She saved the buying keywords for when the shop has products.
+
+What changed was the plan. She stopped writing about plants in general and started from one real search.
+
+## Quiz
+
+### Q1. What is the difference between a keyword and intent?
+
+<details>
+<summary>Show answer</summary>
+
+A keyword is what people type, and intent is why they type it. The lesson says intent matters more.
+</details>
+
+### Q2. What are the four intents?
+
+<details>
+<summary>Show answer</summary>
+
+Informational, navigational, commercial, and transactional. They mean learn, reach a known site, compare, and do or buy.
+</details>
+
+### Q3. Page one for your keyword is all product pages. What should you do?
+
+<details>
+<summary>Show answer</summary>
+
+Do not write a guide and hope, because page one shows what people want. A product page matches a product query, and a guide matches a query whose results are guides.
+</details>
+
+### Q4. Name two free ways to find keywords.
+
+<details>
+<summary>Show answer</summary>
+
+Any two of these count: Google autocomplete, People Also Ask, related searches at the bottom of the results, and your own queries in Search Console.
+</details>
+
+### Q5. What is the 3-question filter for?
+
+<details>
+<summary>Show answer</summary>
+
+Before you write, ask if people search it, if you know what they want, and if you can add something the top pages do not have. A "no" means pick another keyword.
+</details>
+
+
 ## Do today
 
 1. Pick a topic you know. Write 10 keywords for it. Use autocomplete and People Also Ask.

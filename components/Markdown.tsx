@@ -136,6 +136,75 @@ function MarkdownBlock({
   );
 }
 
+type QuizQuestion = {
+  n: number;
+  prompt: string;
+  answer: string;
+};
+
+function parseQuiz(markdown: string): QuizQuestion[] {
+  const questions: QuizQuestion[] = [];
+
+  for (const chunk of markdown.split(/^###\s+/m).slice(1)) {
+    const breakAt = chunk.indexOf("\n");
+    const heading = (breakAt === -1 ? chunk : chunk.slice(0, breakAt)).trim();
+    const body = breakAt === -1 ? "" : chunk.slice(breakAt + 1);
+    const match = /^Q(\d+)\.\s+(.+)$/.exec(heading);
+    if (!match) continue;
+
+    const details = /<details\b[^>]*>([\s\S]*?)<\/details>/i.exec(body);
+    const source = details ? details[1] : body;
+    const answer = source.replace(/<summary\b[^>]*>[\s\S]*?<\/summary>/gi, "").trim();
+    if (!answer) continue;
+
+    questions.push({
+      n: Number(match[1]),
+      prompt: match[2].trim(),
+      answer,
+    });
+  }
+
+  return questions;
+}
+
+function RealLifeExample({ markdown }: { markdown: string }) {
+  return (
+    <div className="mt-4 rounded-xl border border-line bg-card px-5 py-5 sm:px-6 [&_p:first-of-type]:mt-0">
+      <MarkdownBlock markdown={markdown} />
+    </div>
+  );
+}
+
+function Quiz({ markdown }: { markdown: string }) {
+  const questions = parseQuiz(markdown);
+  if (questions.length === 0) return <MarkdownBlock markdown={markdown} />;
+
+  return (
+    <ol className="mt-4 list-none space-y-4 p-0 font-sans">
+      {questions.map((question) => (
+        <li key={question.n}>
+          <article className="rounded-xl border border-line bg-card px-5 py-4">
+            <h3 className="text-lg font-semibold leading-snug text-ink">
+              <span className="mr-2 font-medium text-accent tabular-nums">
+                {question.n}
+              </span>
+              {question.prompt}
+            </h3>
+            <details className="mt-2">
+              <summary className="min-h-11 cursor-pointer py-2 text-sm font-medium text-accent">
+                Show answer
+              </summary>
+              <div className="pb-2 text-base leading-relaxed text-ink [&_p:first-of-type]:mt-0 [&_p:last-child]:mb-0">
+                <MarkdownBlock markdown={question.answer} />
+              </div>
+            </details>
+          </article>
+        </li>
+      ))}
+    </ol>
+  );
+}
+
 type Section = {
   title: string | null;
   body: string;
@@ -190,7 +259,13 @@ export function Markdown({ markdown }: { markdown: string }) {
                 {section.title}
               </h2>
             ) : null}
-            <MarkdownBlock markdown={section.body} markVideos={isWatch} />
+            {section.title === "Real-life example" ? (
+              <RealLifeExample markdown={section.body} />
+            ) : section.title === "Quiz" ? (
+              <Quiz markdown={section.body} />
+            ) : (
+              <MarkdownBlock markdown={section.body} markVideos={isWatch} />
+            )}
           </section>
         );
       })}
